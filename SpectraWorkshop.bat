@@ -1,5 +1,5 @@
 @echo off
-rem Starts the Data Viewer without a console window.
+rem Starts SpectraWorkshop without a console window.
 rem Uses the virtual environment of the project (.venv) if there is one,
 rem otherwise pythonw.exe from the PATH. No installation of the package is needed.
 cd /d "%~dp0"

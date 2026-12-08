@@ -58,7 +58,7 @@ from spectra_workshop.fileio.eqa import read_eqa_file
 from spectra_workshop.fileio.winisi import read_winisi_file
 from spectra_workshop.fileio.winisi_writer import default_extension, stored_as_received, write_winisi
 
-APP_NAME = "Data Viewer"
+APP_NAME = "SpectraWorkshop"
 
 VIEW_CASCADE = "cascade"
 VIEW_TILE = "tile"

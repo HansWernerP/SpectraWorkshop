@@ -50,7 +50,8 @@ from spectra_workshop.core.column_types import (
 )
 from spectra_workshop.core.column_types import COLLAPSED_HEADER, COLLAPSED_SEPARATOR
 
-FORMAT_MARK = "Data Viewer"
+FORMAT_MARK = "SpectraWorkshop"
+LEGACY_FORMAT_MARKS = ("Data Viewer",)  # files of the earlier program name
 FORMAT_VERSION = 2
 
 LAYOUT_COLLAPSED = "collapsed"
@@ -418,7 +419,7 @@ def _parse_info(comment: str | None) -> dict | None:
         info = json.loads(text)
     except ValueError:
         return None
-    return info if isinstance(info, dict) and info.get(F_FORMAT) == FORMAT_MARK else None
+    return info if isinstance(info, dict) and info.get(F_FORMAT) in (FORMAT_MARK, *LEGACY_FORMAT_MARKS) else None
 
 
 def _column_name(value, n: int) -> str:

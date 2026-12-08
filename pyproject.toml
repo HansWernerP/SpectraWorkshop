@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "spectra-workshop"
 version = "0.1.0"
-description = "Data Viewer: view, edit and analyse NIR spectra and their reference data (PySide6)"
+description = "SpectraWorkshop: view, edit and analyse NIR spectra and their reference data (PySide6)"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]

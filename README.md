@@ -1,4 +1,4 @@
-# SpectraWorkshop – Data Viewer
+# SpectraWorkshop
 
 A desktop program to view, edit and analyse NIR spectra and their reference data,
 built with Python and [PySide6](https://doc.qt.io/qtforpython/) (Qt).
@@ -54,7 +54,7 @@ spectra-workshop
 
 or `python -m spectra_workshop`.
 
-On Windows you can also double-click **`Data Viewer.bat`**. It starts the program without a
+On Windows you can also double-click **`SpectraWorkshop.bat`**. It starts the program without a
 console window and uses the `.venv` of the project if there is one; it works without
 `pip install -e .` as long as the packages of `requirements.txt` are installed.
 
@@ -85,7 +85,7 @@ SpectraWorkshop/
 │       ├── spectra_plot.py      spectra plots
 │       ├── ...
 │       └── dialogs/             dialogs (average, merge, prediction, preferences, ...)
-├── Data Viewer.bat              start on Windows
+├── SpectraWorkshop.bat          start on Windows
 ├── pyproject.toml               package and dependencies
 ├── requirements.txt
 ├── LICENSE
