@@ -1,8 +1,10 @@
 """Entry point of SpectraWorkshop: python -m spectra_workshop (Windows, Linux, macOS)."""
 
 import sys
+from importlib.resources import files
 
 from PySide6.QtCore import QSettings
+from PySide6.QtGui import QIcon
 from PySide6.QtWidgets import QApplication
 
 from spectra_workshop.ui.main_window import APP_NAME, MainWindow
@@ -28,6 +30,7 @@ def main() -> int:
     app = QApplication(sys.argv)
     app.setApplicationName(APP_NAME)
     app.setOrganizationName(ORGANIZATION)
+    app.setWindowIcon(QIcon(str(files("spectra_workshop") / "resources" / "spectra_workshop.png")))
     migrate_settings()
     window = MainWindow()
     window.show()

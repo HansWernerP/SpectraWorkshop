@@ -58,6 +58,20 @@ On Windows you can also double-click **`SpectraWorkshop.bat`**. It starts the pr
 console window and uses the `.venv` of the project if there is one; it works without
 `pip install -e .` as long as the packages of `requirements.txt` are installed.
 
+## Windows program (without Python)
+
+`packaging\build_windows.bat` builds a Windows program with
+[PyInstaller](https://pyinstaller.org):
+
+```bat
+.venv\Scripts\pip install -e . pyinstaller
+packaging\build_windows.bat
+```
+
+The result is the folder `dist\SpectraWorkshop` with `SpectraWorkshop.exe` and the Python
+interpreter and libraries in `_internal`. Nothing is unpacked at a start, so the program
+starts in about a second. Copy or zip the whole folder to run it on a computer without Python.
+
 ## Project structure
 
 ```
@@ -85,6 +99,7 @@ SpectraWorkshop/
 │       ├── spectra_plot.py      spectra plots
 │       ├── ...
 │       └── dialogs/             dialogs (average, merge, prediction, preferences, ...)
+├── packaging/                   Windows program (PyInstaller) and program icon
 ├── SpectraWorkshop.bat          start on Windows
 ├── pyproject.toml               package and dependencies
 ├── requirements.txt
