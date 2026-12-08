@@ -60,6 +60,11 @@ console window and uses the `.venv` of the project if there is one; it works wit
 
 ## Windows program (without Python)
 
+A ready-to-run Windows version is available under
+[Releases](https://github.com/HansWernerP/SpectraWorkshop/releases): download the ZIP file,
+unpack it and start `SpectraWorkshop\SpectraWorkshop.exe`. The program is not signed, so
+Windows SmartScreen may warn at the first start ("More info" → "Run anyway").
+
 `packaging\build_windows.bat` builds a Windows program with
 [PyInstaller](https://pyinstaller.org):
 
@@ -71,6 +76,8 @@ packaging\build_windows.bat
 The result is the folder `dist\SpectraWorkshop` with `SpectraWorkshop.exe` and the Python
 interpreter and libraries in `_internal`. Nothing is unpacked at a start, so the program
 starts in about a second. Copy or zip the whole folder to run it on a computer without Python.
+`packaging\make_release.py` adds the license texts of the bundled software and writes the
+release ZIP file `dist\SpectraWorkshop-<version>-windows-x64.zip`.
 
 ## Project structure
 
