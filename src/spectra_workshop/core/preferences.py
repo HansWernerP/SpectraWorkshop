@@ -8,8 +8,8 @@ from dataclasses import dataclass, field
 import pandas as pd
 from PySide6.QtCore import QSettings
 
-from column_types import ColumnType
-from formats import parse_date_format, parse_number_format
+from spectra_workshop.core.column_types import ColumnType
+from spectra_workshop.core.formats import parse_date_format, parse_number_format
 
 # Always first, in this order: they are not part of the free order.
 FIXED_GROUPS = (ColumnType.SAMPLE_ID, ColumnType.IGNORED, ColumnType.SPECTRA)

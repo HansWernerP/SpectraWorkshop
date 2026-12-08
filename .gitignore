@@ -22,3 +22,8 @@ Chatverlauf.md
 
 # Excel lock files
 ~$*.xlsx
+
+# Packaging
+build/
+dist/
+*.egg-info/

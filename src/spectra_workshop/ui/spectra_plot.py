@@ -14,9 +14,9 @@ from PySide6.QtCore import QPointF, QRect, QRectF, QSettings, QSize, Qt, Signal
 from PySide6.QtGui import QColor, QFontMetrics, QPainter, QPen, QPolygonF, QTransform
 from PySide6.QtWidgets import QApplication, QFileDialog, QMessageBox, QRubberBand, QVBoxLayout, QWidget
 
-from column_types import ColumnType
-from data_window import DataWindow, format_number
-from math_treatments import Step, apply_treatments, describe
+from spectra_workshop.core.column_types import ColumnType
+from spectra_workshop.ui.data_window import DataWindow, format_number
+from spectra_workshop.core.math_treatments import Step, apply_treatments, describe
 
 # How the spectra are chosen in the settings dock.
 MODE_ROW = "row"              # by row index (1-based)

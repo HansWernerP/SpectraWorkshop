@@ -25,7 +25,7 @@ from pathlib import Path
 
 import numpy as np
 
-from winisi import _cstr, _Instrument
+from spectra_workshop.fileio.winisi import _cstr, _Instrument
 
 EQA_HEADER = 0x180
 EQ_HEADER = 0x80

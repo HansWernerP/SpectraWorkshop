@@ -23,7 +23,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from column_types import (
+from spectra_workshop.core.column_types import (
     COLUMN_GROUPS_ATTR,
     FILE_HEADER_ATTR,
     HIDDEN_COLUMNS_ATTR,
@@ -35,9 +35,9 @@ from column_types import (
     ColumnType,
     classify_columns,
 )
-from dataframe_model import DataFrameModel
-from preferences import load_preferences, matches_hidden, order_columns
-from undo_commands import (
+from spectra_workshop.ui.dataframe_model import DataFrameModel
+from spectra_workshop.core.preferences import load_preferences, matches_hidden, order_columns
+from spectra_workshop.ui.undo_commands import (
     UNDO_LIMIT,
     RenameColumnCommand,
     SetColumnTypeCommand,

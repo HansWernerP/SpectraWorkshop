@@ -26,8 +26,8 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from column_types import ColumnType
-from preferences import (
+from spectra_workshop.core.column_types import ColumnType
+from spectra_workshop.core.preferences import (
     DEFAULT_FORMATS,
     FIXED_GROUPS,
     FORMATTED_GROUPS,

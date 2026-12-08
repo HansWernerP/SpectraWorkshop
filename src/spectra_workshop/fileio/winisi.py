@@ -25,7 +25,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from column_types import (
+from spectra_workshop.core.column_types import (
     ESTIMATE_COLUMNS_ATTR,
     FILE_HEADER_ATTR,
     IGNORED_COLUMNS_ATTR,

@@ -24,11 +24,11 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from column_types import ColumnType
-from data_window import DataWindow
-from prediction_dialog import prediction_columns
-from spectra_plot import nice_ticks
-from validation import GH_LIMIT, NH_LIMIT, T_LIMIT, report, used_mask, validation_stats
+from spectra_workshop.core.column_types import ColumnType
+from spectra_workshop.ui.data_window import DataWindow
+from spectra_workshop.ui.dialogs.prediction_dialog import prediction_columns
+from spectra_workshop.ui.spectra_plot import nice_ticks
+from spectra_workshop.core.validation import GH_LIMIT, NH_LIMIT, T_LIMIT, report, used_mask, validation_stats
 
 SHOW_NIR = "nir"
 SHOW_GH = "gh"

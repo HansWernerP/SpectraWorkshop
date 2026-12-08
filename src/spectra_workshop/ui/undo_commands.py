@@ -13,8 +13,8 @@ import numpy as np
 from PySide6.QtGui import QUndoCommand
 
 if TYPE_CHECKING:
-    from column_types import ColumnType
-    from data_window import DataWindow
+    from spectra_workshop.core.column_types import ColumnType
+    from spectra_workshop.ui.data_window import DataWindow
 
 UNDO_LIMIT = 50  # steps per table
 

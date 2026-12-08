@@ -12,7 +12,7 @@ from PySide6.QtWidgets import (
     QVBoxLayout,
 )
 
-from excel_io import EXCEL_MAX_COLUMNS, LAYOUT_COLLAPSED, LAYOUT_EXPANDED
+from spectra_workshop.fileio.excel_io import EXCEL_MAX_COLUMNS, LAYOUT_COLLAPSED, LAYOUT_EXPANDED
 
 
 class ExcelExportDialog(QDialog):

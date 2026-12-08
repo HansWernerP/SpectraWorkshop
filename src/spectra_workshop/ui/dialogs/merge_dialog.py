@@ -27,7 +27,7 @@ from PySide6.QtWidgets import (
     QVBoxLayout,
 )
 
-from column_types import WINISI_RAW_ATTR, ColumnType
+from spectra_workshop.core.column_types import WINISI_RAW_ATTR, ColumnType
 
 LEAVE_OUT = "(leave out)"
 

@@ -35,7 +35,7 @@ cd SpectraWorkshop
 python -m venv .venv
 ```
 
-Activate the virtual environment and install the packages:
+Activate the virtual environment and install the program with its packages:
 
 ```bash
 # Windows
@@ -43,35 +43,54 @@ Activate the virtual environment and install the packages:
 # Linux / macOS
 source .venv/bin/activate
 
-pip install -r requirements.txt
+pip install -e .
 ```
 
 ## Start
 
 ```bash
-python main.py
+spectra-workshop
 ```
 
+or `python -m spectra_workshop`.
+
 On Windows you can also double-click **`Data Viewer.bat`**. It starts the program without a
-console window and uses the `.venv` of the project if there is one.
+console window and uses the `.venv` of the project if there is one; it works without
+`pip install -e .` as long as the packages of `requirements.txt` are installed.
 
 ## Project structure
 
-| File | Content |
-|------|---------|
-| `main.py` | Entry point |
-| `main_window.py` | Main window: menus, toolbar, docks, MDI area |
-| `data_window.py`, `dataframe_model.py` | Table of a data set (pandas DataFrame in a Qt view) |
-| `properties_panel.py` | Properties dock: file information and column groups |
-| `column_types.py` | Column groups and their detection |
-| `winisi.py`, `winisi_writer.py` | Read and write WinISI files |
-| `jcamp.py` | Read JCAMP-DX files |
-| `excel_io.py` | Excel export/import and project files |
-| `spectra_plot.py`, `spectra_settings_panel.py` | Spectra plots |
-| `math_treatments.py`, `math_treatments_panel.py` | SNV, Detrend, Derivative |
-| `prediction.py`, `prediction_dialog.py`, `eqa.py` | Prediction with WinISI equations |
-| `validation.py`, `validation_window.py` | Predicted against reference values |
-| `undo_commands.py` | Undo/redo steps |
+```
+SpectraWorkshop/
+├── src/spectra_workshop/
+│   ├── __main__.py              entry point (python -m spectra_workshop)
+│   ├── core/                    data and computations, no user interface
+│   │   ├── column_types.py      column groups and their detection
+│   │   ├── formats.py           number and date formats
+│   │   ├── preferences.py       settings of the program
+│   │   ├── math_treatments.py   SNV, Detrend, Derivative
+│   │   ├── prediction.py        prediction with WinISI equations
+│   │   └── validation.py        predicted against reference values
+│   ├── fileio/                  reading and writing files
+│   │   ├── winisi.py            read WinISI files
+│   │   ├── winisi_writer.py     write WinISI files
+│   │   ├── jcamp.py             read JCAMP-DX files
+│   │   ├── excel_io.py          Excel export/import and project files
+│   │   └── eqa.py               WinISI equation files
+│   └── ui/                      user interface (PySide6)
+│       ├── main_window.py       menus, toolbar, docks, MDI area
+│       ├── data_window.py       table of a data set
+│       ├── dataframe_model.py   pandas DataFrame as Qt model
+│       ├── properties_panel.py  file information and column groups
+│       ├── spectra_plot.py      spectra plots
+│       ├── ...
+│       └── dialogs/             dialogs (average, merge, prediction, preferences, ...)
+├── Data Viewer.bat              start on Windows
+├── pyproject.toml               package and dependencies
+├── requirements.txt
+├── LICENSE
+└── README.md
+```
 
 ## Note
 

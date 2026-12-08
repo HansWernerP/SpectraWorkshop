@@ -21,8 +21,8 @@ from PySide6.QtWidgets import (
     QVBoxLayout,
 )
 
-from column_types import WINISI_RAW_ATTR, ColumnType
-from prediction import (
+from spectra_workshop.core.column_types import WINISI_RAW_ATTR, ColumnType
+from spectra_workshop.core.prediction import (
     PredictionResult,
     companion_file,
     match_wavelengths,

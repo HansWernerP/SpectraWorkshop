@@ -28,8 +28,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from column_types import FILE_HEADER_ATTR, SOURCE_ATTR
-from winisi import _clean32, _cstr, _file_header, _format_wavelength, _Instrument
+from spectra_workshop.core.column_types import FILE_HEADER_ATTR, SOURCE_ATTR
+from spectra_workshop.fileio.winisi import _clean32, _cstr, _file_header, _format_wavelength, _Instrument
 
 EQA_TYPES = (8, 9)
 HEADER_SIZE = 0x180

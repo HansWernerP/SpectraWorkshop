@@ -20,7 +20,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from math_treatments import (
+from spectra_workshop.core.math_treatments import (
     DEFAULT_PARAMS,
     DERIVATIVE,
     DERIVATIVE_LABELS,

@@ -35,6 +35,11 @@ TITLE_ATTR = "title"
 WINISI_RAW_ATTR = "winisi_raw"
 
 
+# The spectra of a row as one text ("collapsed" view and Excel files).
+COLLAPSED_SEPARATOR = ","
+COLLAPSED_HEADER = "Spectra"
+
+
 class ColumnType(Enum):
     """Column group: (display name, light background color)."""
 

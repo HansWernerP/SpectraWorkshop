@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spectra-workshop"
+version = "0.1.0"
+description = "Data Viewer: view, edit and analyse NIR spectra and their reference data (PySide6)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "HansWernerP" }]
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.6",
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "openpyxl>=3.1",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: X11 Applications :: Qt",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+
+[project.urls]
+Homepage = "https://github.com/HansWernerP/SpectraWorkshop"
+
+[project.gui-scripts]
+spectra-workshop = "spectra_workshop.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -20,7 +20,7 @@ from PySide6.QtWidgets import (
     QVBoxLayout,
 )
 
-from column_types import ColumnType
+from spectra_workshop.core.column_types import ColumnType
 
 AVERAGE_BY_NUMBER = "number"
 AVERAGE_GROUPS = "groups"

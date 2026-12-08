@@ -18,7 +18,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from column_types import REFERENCE_COLUMNS_ATTR, SOURCE_ATTR
+from spectra_workshop.core.column_types import REFERENCE_COLUMNS_ATTR, SOURCE_ATTR
 
 MISSING_VALUE = -9.973e23  # Perten instruments write this for "no value"
 

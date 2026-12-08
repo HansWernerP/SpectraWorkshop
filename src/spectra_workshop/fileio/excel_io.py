@@ -38,7 +38,7 @@ from openpyxl.comments import Comment
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
-from column_types import (
+from spectra_workshop.core.column_types import (
     COLUMN_GROUPS_ATTR,
     FILE_HEADER_ATTR,
     HIDDEN_COLUMNS_ATTR,
@@ -48,7 +48,7 @@ from column_types import (
     TITLE_ATTR,
     ColumnType,
 )
-from dataframe_model import COLLAPSED_HEADER, COLLAPSED_SEPARATOR
+from spectra_workshop.core.column_types import COLLAPSED_HEADER, COLLAPSED_SEPARATOR
 
 FORMAT_MARK = "Data Viewer"
 FORMAT_VERSION = 2

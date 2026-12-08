@@ -10,11 +10,9 @@ import pandas as pd
 from PySide6.QtCore import QAbstractTableModel, QModelIndex, Qt, Signal
 from PySide6.QtGui import QBrush, QColor, QFont
 
-from column_types import ColumnType
-from formats import format_column
+from spectra_workshop.core.column_types import COLLAPSED_HEADER, COLLAPSED_SEPARATOR, ColumnType
+from spectra_workshop.core.formats import format_column
 
-COLLAPSED_SEPARATOR = ","
-COLLAPSED_HEADER = "Spectra"
 IGNORED_HEADER = "ign."  # short header text of the Ignored column
 
 

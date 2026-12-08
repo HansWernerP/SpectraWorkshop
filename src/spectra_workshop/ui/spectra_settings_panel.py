@@ -21,9 +21,9 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from data_window import DataWindow
-from spectra_plot import COLOR_CATEGORY, COLOR_CORRELATION, COLOR_DATASET, MODE_ROW, SpectraPlotWindow
-from view_icons import copy_icon, pan_icon, reset_view_icon, zoom_in_icon, zoom_out_icon
+from spectra_workshop.ui.data_window import DataWindow
+from spectra_workshop.ui.spectra_plot import COLOR_CATEGORY, COLOR_CORRELATION, COLOR_DATASET, MODE_ROW, SpectraPlotWindow
+from spectra_workshop.ui.view_icons import copy_icon, pan_icon, reset_view_icon, zoom_in_icon, zoom_out_icon
 
 
 class SpectraSettingsPanel(QWidget):

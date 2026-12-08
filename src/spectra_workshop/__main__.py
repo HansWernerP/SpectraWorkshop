@@ -1,10 +1,10 @@
-"""Entry point for the Data Viewer application (Windows, Linux, macOS)."""
+"""Entry point of the Data Viewer: python -m spectra_workshop (Windows, Linux, macOS)."""
 
 import sys
 
 from PySide6.QtWidgets import QApplication
 
-from main_window import APP_NAME, MainWindow
+from spectra_workshop.ui.main_window import APP_NAME, MainWindow
 
 
 def main() -> int:

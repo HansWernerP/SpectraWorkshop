@@ -30,9 +30,9 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from column_types import ColumnType
-from data_window import SPECTRA_COLLAPSED, SPECTRA_EXPANDED, SPECTRA_HIDDEN, DataWindow
-from winisi import FILE_ID, HEADER_TEXT_FIELDS, MASTER_NO, MOISTURE_BASES, MOISTURE_BASIS, SERIAL_NO
+from spectra_workshop.core.column_types import ColumnType
+from spectra_workshop.ui.data_window import SPECTRA_COLLAPSED, SPECTRA_EXPANDED, SPECTRA_HIDDEN, DataWindow
+from spectra_workshop.fileio.winisi import FILE_ID, HEADER_TEXT_FIELDS, MASTER_NO, MOISTURE_BASES, MOISTURE_BASIS, SERIAL_NO
 
 # File header fields (e.g. of WinISI files) in display order; shown only when present.
 HEADER_FIELDS_BEFORE_ROWS = ["File Date", FILE_ID, MASTER_NO, SERIAL_NO, "Instrument Model"]

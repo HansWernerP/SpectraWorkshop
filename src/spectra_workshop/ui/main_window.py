@@ -23,7 +23,7 @@ from PySide6.QtWidgets import (
     QToolBar,
 )
 
-from column_types import (
+from spectra_workshop.core.column_types import (
     COLUMN_GROUPS_ATTR,
     FILE_HEADER_ATTR,
     HIDDEN_COLUMNS_ATTR,
@@ -33,30 +33,30 @@ from column_types import (
     WINISI_RAW_ATTR,
     ColumnType,
 )
-from average_dialog import AverageDialog, average_groups
-from data_window import DataWindow
-from merge_dialog import MergeDialog, merge_tables
-from excel_io import LAYOUT_COLLAPSED, read_excel_file, write_excel, write_workbook
-from export_dialogs import ExcelExportDialog
-from jcamp import read_jcamp_file
-from preferences_dialog import PreferencesDialog
-from prediction import read_equations
-from prediction_dialog import PredictionDialog, add_prediction_columns, run_prediction
-from validation_window import EquationInfo, ValidationSettingsPanel, ValidationWindow
-from properties_panel import PropertiesPanel
-from math_treatments_panel import MathTreatmentsPanel
-from spectra_plot import SpectraPlotWindow
-from spectra_settings_panel import SpectraSettingsPanel
-from select_dialogs import (
+from spectra_workshop.ui.dialogs.average_dialog import AverageDialog, average_groups
+from spectra_workshop.ui.data_window import DataWindow
+from spectra_workshop.ui.dialogs.merge_dialog import MergeDialog, merge_tables
+from spectra_workshop.fileio.excel_io import LAYOUT_COLLAPSED, read_excel_file, write_excel, write_workbook
+from spectra_workshop.ui.dialogs.export_dialogs import ExcelExportDialog
+from spectra_workshop.fileio.jcamp import read_jcamp_file
+from spectra_workshop.ui.dialogs.preferences_dialog import PreferencesDialog
+from spectra_workshop.core.prediction import read_equations
+from spectra_workshop.ui.dialogs.prediction_dialog import PredictionDialog, add_prediction_columns, run_prediction
+from spectra_workshop.ui.validation_window import EquationInfo, ValidationSettingsPanel, ValidationWindow
+from spectra_workshop.ui.properties_panel import PropertiesPanel
+from spectra_workshop.ui.math_treatments_panel import MathTreatmentsPanel
+from spectra_workshop.ui.spectra_plot import SpectraPlotWindow
+from spectra_workshop.ui.spectra_settings_panel import SpectraSettingsPanel
+from spectra_workshop.ui.dialogs.select_dialogs import (
     SelectByRowIndexDialog,
     SelectBySampleInfosDialog,
     SelectIthSampleDialog,
     SelectRandomSamplesDialog,
 )
-from view_icons import cascade_icon, import_data_icon, spectra_icon, table_icon, tabbed_icon, tile_icon
-from eqa import read_eqa_file
-from winisi import read_winisi_file
-from winisi_writer import default_extension, stored_as_received, write_winisi
+from spectra_workshop.ui.view_icons import cascade_icon, import_data_icon, spectra_icon, table_icon, tabbed_icon, tile_icon
+from spectra_workshop.fileio.eqa import read_eqa_file
+from spectra_workshop.fileio.winisi import read_winisi_file
+from spectra_workshop.fileio.winisi_writer import default_extension, stored_as_received, write_winisi
 
 APP_NAME = "Data Viewer"
 

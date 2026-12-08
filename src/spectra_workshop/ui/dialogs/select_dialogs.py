@@ -26,8 +26,8 @@ from PySide6.QtWidgets import (
     QVBoxLayout,
 )
 
-from column_types import ColumnType
-from formats import parse_dates
+from spectra_workshop.core.column_types import ColumnType
+from spectra_workshop.core.formats import parse_dates
 
 DATE_FORMAT = "yyyy-MM-dd HH:mm:ss"
 

@@ -28,8 +28,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from column_types import WINISI_RAW_ATTR, ColumnType
-from winisi import (
+from spectra_workshop.core.column_types import WINISI_RAW_ATTR, ColumnType
+from spectra_workshop.fileio.winisi import (
     AS_RECEIVED,
     DRY_MATTER,
     FILE_ID,
